@@ -1,0 +1,24 @@
+# Common
+.env
+.DS_Store
+*.log
+
+# Backend (Python)
+backend/__pycache__/
+backend/*.pyc
+backend/.venv/
+backend/env/
+backend/venv/
+backend/.pytest_cache/
+
+# Frontend (React/Node)
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# IDE
+.vscode/
+.idea/

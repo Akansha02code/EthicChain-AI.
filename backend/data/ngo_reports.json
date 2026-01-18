@@ -1,0 +1,32 @@
+[
+    {
+        "id": "ngo-101",
+        "company": "TechGlobal Inc",
+        "title": "Supply Chain Labor Violations Report 2024",
+        "summary": "Evidence of excessive overtime and poor working conditions in Tier 2 factories.",
+        "published_at": "2024-03-15",
+        "source": "Fair Labor Watch",
+        "risk_level": "High",
+        "url": "https://example.org/reports/techglobal-2024"
+    },
+    {
+        "id": "ngo-102",
+        "company": "GreenEnergy Corp",
+        "title": "Amazon Deforestation Linkages",
+        "summary": "Supply chain audit reveals sourcing from protected areas.",
+        "published_at": "2023-11-10",
+        "source": "Earth Guardians",
+        "risk_level": "Critical",
+        "url": "https://example.org/reports/greenenergy-forests"
+    },
+    {
+        "id": "ngo-103",
+        "company": "FastFashion Co",
+        "title": "Water Pollution in Dyeing Units",
+        "summary": "Untreated effluent discharge found in 3 supplier locations.",
+        "published_at": "2024-01-20",
+        "source": "Clean Water Alliance",
+        "risk_level": "Medium",
+        "url": "https://example.org/reports/fastfashion-water"
+    }
+]

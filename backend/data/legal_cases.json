@@ -1,0 +1,22 @@
+[
+    {
+        "case_id": "LEG-2023-0045",
+        "company": "TechGlobal Inc",
+        "title": "State of California vs TechGlobal Inc",
+        "description": "Class action lawsuit regarding unpaid wages and break violations.",
+        "status": "Ongoing",
+        "filing_date": "2023-08-12",
+        "jurisdiction": "USA",
+        "url": "https://court-records.example.gov/cases/LEG-2023-0045"
+    },
+    {
+        "case_id": "EU-2024-112",
+        "company": "PharmaLife Ltd",
+        "title": "EU Commission Antitrust Probe",
+        "description": "Investigation into price fixing practices in Eastern Europe.",
+        "status": "Settled",
+        "filing_date": "2024-02-01",
+        "jurisdiction": "EU",
+        "url": "https://ec.europa.eu/competition/cases/112"
+    }
+]
